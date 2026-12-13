@@ -2,6 +2,12 @@
 
 Reinforcement learning experiments for **TrackMania 2020** (Fullspeed tracks) built with the [TMRL](https://github.com/trackmania-rl/tmrl) framework (`SAC` / custom actor-trainer pipeline) for the university *AI in Games* (`P_AI_w_grach`) project.
 
+## Demo Video
+
+[![Watch TrackMania Fullspeed AI Demo on YouTube](https://img.youtube.com/vi/WfdLXEpmhFo/hqdefault.jpg)](https://youtu.be/WfdLXEpmhFo)
+
+> [Watch the demo video on YouTube](https://youtu.be/WfdLXEpmhFo)
+
 ## Preview
 
 ![TrackMania Fullspeed AI Training](Przechwytywanie.JPG)
