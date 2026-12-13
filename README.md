@@ -2,6 +2,12 @@
 
 Reinforcement learning experiments for **TrackMania 2020** (Fullspeed tracks) built with the [TMRL](https://github.com/trackmania-rl/tmrl) framework (`SAC` / custom actor-trainer pipeline) for the university *AI in Games* (`P_AI_w_grach`) project.
 
+## Preview
+
+![TrackMania Fullspeed AI Training](Przechwytywanie.JPG)
+
+![Best Run / Evaluation](best_sd.JPG)
+
 ## Repository Contents
 
 - `custom_actor_module.py` — Customized TMRL `Server` / `Trainer` / `RolloutWorker` pipeline
@@ -10,7 +16,6 @@ Reinforcement learning experiments for **TrackMania 2020** (Fullspeed tracks) bu
 - `CustomTackmaniaEnv.py` — Custom `GenericGymEnv` wrapper
 - `main.py` — Training loop entry point
 - `notes.txt` — Weights & Biases (`wandb`) training run links
-- `Przechwytywanie.JPG`, `best_sd.JPG` — Training & run screenshots
 - `Bryłkowski Arkadiusz - Prezentacja.pptx` — Project presentation slides
 
 ## Running the TMRL Pipeline
