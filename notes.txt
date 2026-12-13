@@ -1,0 +1,7 @@
+1st run
+https://wandb.ai/tmrl/tmrl/runs/SAC_4_imgs_pretrained_vgs_v7?nw=nwuser1773826710
+
+
+
+2nd run 
+https://wandb.ai/tmrl/tmrl/runs/SAC_4_imgs_pretrained_vgs_fullspeed_2.1/workspace?nw=nwuservgs
